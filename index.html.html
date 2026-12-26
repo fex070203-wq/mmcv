@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f1e8">
+<title>An Archive of Becoming</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">An Archive of Becoming</div>
+  <nav class="nav" aria-label="主导航">
+    <button class="active" data-go="timeline">时间轴</button><button data-go="letters">年度总结</button><button data-go="happening">正在发生</button>
+  </nav>
+</header>
+<main>
+  <header class="hero">
+    <div class="eyebrow">A PERSONAL ARCHIVE · 2026—2027</div>
+    <h1>An Archive of Becoming</h1>
+    <div class="subtitle">在时间里，慢慢成为。</div>
+    <div class="intro">收集经过的日子，也收集那些正在发生的自己。<br>Somewhere between who I was and who I am becoming.</div>
+  </header>
+
+  <section class="section active" id="timeline">
+    <div class="section-head"><div><h2>01 — The Branches of Time</h2><p>时间在枝桠间留下痕迹</p></div><button class="action" id="addEvent">＋ 添加节点</button></div>
+    <div class="tree-wrap">
+      <svg class="tree-svg" viewBox="0 0 900 760" role="img" aria-label="一棵由根部向上生长的树枝时间轴">
+        <defs><filter id="rough" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".075" numOctaves="3" seed="17" result="barkNoise"/><feDisplacementMap in="SourceGraphic" in2="barkNoise" scale="4.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+        <filter id="branchShadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2"/></filter></defs>
+        <g id="treeBranches">
+          <path class="branch root" d="M450 740 C435 680 470 630 450 580 C420 520 390 480 410 425 C430 375 480 350 475 300 C470 250 425 230 440 180 C455 130 505 110 520 65"/>
+          <path class="branch main" d="M450 580 C390 560 330 535 260 550 C205 560 170 540 125 510"/>
+          <path class="branch main" d="M430 430 C365 420 330 390 280 365 C230 340 185 360 135 330"/>
+          <path class="branch mid" d="M475 300 C530 290 575 260 620 230 C675 195 720 205 780 175"/>
+          <path class="branch mid" d="M440 180 C395 155 365 125 350 85 C338 55 320 42 295 25"/>
+          <path class="branch mid" d="M520 65 C555 48 585 35 610 15"/>
+          <path class="branch mid" d="M410 425 C360 455 320 480 290 505"/>
+          <path class="branch mid" d="M450 580 C505 535 555 505 600 465 C645 425 690 425 750 445"/>
+          <path class="branch thin" d="M260 550 C220 515 200 490 190 455 M260 550 C220 575 190 590 155 600 M125 510 C100 485 90 465 78 440"/>
+          <path class="branch thin" d="M280 365 C260 320 250 290 225 270 M280 365 C235 380 205 395 180 425 M135 330 C110 300 105 275 110 250"/>
+          <path class="branch thin" d="M620 230 C640 190 645 165 635 135 M620 230 C665 245 700 250 735 245 M780 175 C805 145 810 120 805 95"/>
+          <path class="branch thin" d="M350 85 C330 60 325 40 330 20 M350 85 C380 75 400 55 408 30 M295 25 C275 15 260 8 245 4"/>
+          <path class="branch thin" d="M600 465 C625 480 645 500 655 530 M750 445 C780 455 805 450 830 435"/>
+          <path class="branch thin" d="M290 505 C270 525 255 545 250 570 M410 425 C395 395 390 375 395 350"/>
+        </g>
+        <g id="barkTexture" opacity=".75">
+          <path class="bark" d="M448 735 C435 680 466 630 447 580 C418 520 392 480 410 425 C430 375 480 350 475 300 C470 250 425 230 440 180 C455 130 505 110 520 65"/>
+          <path class="bark" d="M450 580 C390 560 330 535 260 550 C205 560 170 540 125 510 M430 430 C365 420 330 390 280 365 C230 340 185 360 135 330 M475 300 C530 290 575 260 620 230 C675 195 720 205 780 175"/>
+          <path class="bark" d="M447 730 C440 675 461 635 445 585 C426 535 400 490 414 432 C426 390 470 354 467 306 C462 260 431 231 446 184 C459 139 500 112 516 72"/>
+          <path class="bark" d="M455 710 Q468 660 455 626 M430 674 Q445 638 430 600 M432 555 Q450 525 444 490 M405 478 Q424 450 421 427 M454 390 Q485 361 480 333 M452 265 Q430 238 449 208 M473 153 Q495 128 499 105"/>
+          <path class="bark" d="M440 580 Q360 548 285 557 T145 516 M424 432 Q350 411 300 378 T150 337 M478 300 Q550 280 622 230 T775 178 M450 580 Q505 542 560 500 T745 445"/>
+          <path class="bark" d="M447 720 Q420 710 395 723 M455 715 Q478 700 490 677 M419 540 Q385 526 365 535 M438 468 Q463 450 480 421 M466 340 Q500 328 515 309 M450 220 Q416 200 405 177 M492 120 Q520 100 538 85"/>
+        </g>
+        <g id="treeNodes">
+          <g class="tree-node" data-id="n1" transform="translate(520 65)"><circle r="5"/><text x="-12" y="-18" text-anchor="end">新的开始</text><text class="date" x="-12" y="-3" text-anchor="end">JAN — FEB</text></g>
+          <g class="tree-node" data-id="n2" transform="translate(440 180)"><circle r="5"/><text x="18" y="-10">春天抵达</text><text class="date" x="18" y="6">MAR — APR</text></g>
+          <g class="tree-node" data-id="n3" transform="translate(475 300)"><circle r="5"/><text x="-18" y="-12" text-anchor="end">枝生万物</text><text class="date" x="-18" y="4" text-anchor="end">MAY — JUN</text></g>
+          <g class="tree-node" data-id="n4" transform="translate(280 365)"><circle r="5"/><text x="-16" y="-15" text-anchor="end">盛夏来信</text><text class="date" x="-16" y="1" text-anchor="end">JUL</text></g>
+          <g class="tree-node" data-id="n5" transform="translate(260 550)"><circle r="5"/><text x="-15" y="-14" text-anchor="end">重新出发</text><text class="date" x="-15" y="2" text-anchor="end">AUG — SEP</text></g>
+          <g class="tree-node" data-id="n6" transform="translate(600 465)"><circle r="5"/><text x="17" y="-14">秋日收藏</text><text class="date" x="17" y="2">OCT</text></g>
+          <g class="tree-node" data-id="n7" transform="translate(450 580)"><circle r="5"/><text x="-18" y="26" text-anchor="end">写给年末</text><text class="date" x="-18" y="42" text-anchor="end">NOV — DEC</text></g>
+        </g>
+        <g class="leaf-link" id="leafLink" transform="translate(610 15)"><path d="M0 0 C-14 -23 -6 -40 16 -48 C21 -26 15 -8 0 0Z"/><path d="M0 0 Q7 -24 16 -48" fill="none" stroke="#526b43" stroke-width="1.1"/><text x="25" y="-28" font-size="11" fill="#64834f" font-family="Noto Serif SC">正在发生 →</text></g>
+      </svg>
+    </div>
+    <div class="tree-note">Every branch remembers a season of becoming.</div>
+  </section>
+
+  <section class="section" id="letters">
+    <div class="section-head"><div><h2>02 — Letters to Myself</h2><p>把这一年，郑重地交还给时间</p></div><button class="action" id="addLetter">＋ 写一封信</button></div>
+    <p class="envelope-intro">有些话适合被好好封存。每一封信都有自己的钥匙，<br>等到你准备好，再亲手拆开。</p>
+    <div class="envelope-grid" id="envelopeGrid"></div>
+    <div class="opening-scene" id="openingScene"><div class="slip"></div><div class="mini-envelope"><i></i><b></b></div></div><div class="letter-paper" id="letterPaper"><h3 id="letterTitle"></h3><div class="body" id="letterBody"></div><div class="letter-actions"><button class="action small" id="editOpenedLetter">编辑这封信</button><button class="action small" id="closeLetter">重新封存</button></div></div>
+  </section>
+
+  <section class="section" id="happening">
+    <div class="section-head"><div><h2>03 — Still Becoming</h2><p>2027 · 未来正在发生</p></div><span class="eyebrow">A YEAR UNFOLDING</span></div>
+    <div class="calendar-tools"><div class="eyebrow">TWELVE MONTHS · 2027</div></div>
+    <div class="calendar-shell">
+      <div class="calendar-content"><div class="month-grid" id="monthGrid"></div><div class="month-detail" id="monthDetail"><div class="month-title"><h3 id="detailMonth"></h3><button class="action small" id="backMonths">← 全年月份</button></div><div class="days" id="daysGrid"></div></div></div>
+    </div>
+  </section>
+</main>
+<footer>Made of days, held by memory. <span class="script">慢慢成为。</span></footer>
+
+<div class="overlay" id="eventModal"><div class="modal"><button class="close" data-close="eventModal">×</button><h3 id="eventModalTitle">A moment in time</h3><p class="hint">给这段时间留下一点证据。</p><label>节点名称</label><input id="eventName" type="text" maxlength="30" placeholder="例如：第一次独自出发"><label>日期 / 时间范围</label><input id="eventDate" type="text" placeholder="例如：2026.03 — 2026.04"><label>发生了什么</label><textarea id="eventText" placeholder="写下那天的天气、遇见的人，或一个小小的决定……"></textarea><label>照片（可多选，自动压缩）</label><input id="eventPhotos" type="file" accept="image/*" multiple><div class="photo-row" id="eventPhotoPreview"></div><div style="display:flex;justify-content:space-between;margin-top:22px"><button class="action small" id="deleteEvent">删除节点</button><button class="action primary" id="saveEvent">保存记录</button></div></div></div>
+
+<div class="overlay" id="passwordModal"><div class="modal" style="max-width:390px"><button class="close" data-close="passwordModal">×</button><h3>Before you open</h3><p class="hint" id="passwordHint">这封信只写给知道答案的人。</p><label>输入这封信的密码</label><input id="passwordInput" type="password" placeholder="Password"><p id="passwordError" style="color:#a45d4f;font-size:11px;min-height:16px"></p><button class="action primary" style="width:100%" id="unlockLetter">打开信封</button></div></div>
+
+<div class="overlay" id="letterEditModal"><div class="modal"><button class="close" data-close="letterEditModal">×</button><h3 id="letterEditHeading">A letter</h3><p class="hint">文字会保存在这台设备的浏览器中。</p><label>信封名称</label><input id="letterName" type="text" placeholder="写给2026年的自己"><label>信件类型 / 落款</label><input id="letterKind" type="text" placeholder="MY YEAR / FROM A FRIEND"><label>密码（每封信独立设置）</label><input id="letterPassword" type="text" placeholder="例如：spring2027"><label>信件内容</label><textarea id="letterContent" style="min-height:220px" placeholder="亲爱的自己……"></textarea><div style="display:flex;justify-content:flex-end;gap:8px;margin-top:20px"><button class="action" id="deleteLetter">删除信封</button><button class="action primary" id="saveLetter">保存信件</button></div></div></div>
+
+<div class="overlay" id="dayModal"><div class="modal"><button class="close" data-close="dayModal">×</button><h3 id="dayHeading">A day in 2027</h3><p class="hint">把正在发生的日子，留在这里。</p><label>今天发生了什么</label><textarea id="dayText" placeholder="今天的光线、心情、遇见的人……"></textarea><label>照片（自动压缩预览）</label><input id="dayPhotos" type="file" accept="image/*" multiple><div class="photo-row" id="dayPhotoPreview"></div><div style="display:flex;justify-content:flex-end;gap:8px;margin-top:20px"><button class="action" id="clearDay">清空记录</button><button class="action primary" id="saveDay">保存这一天</button></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js" defer></script>
+</body>
+</html>
